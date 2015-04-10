@@ -1,5 +1,7 @@
 # General thoughts #
 
+Отказаться от subdivisions? Продумать спецификацию элементов
+
 Element id is (dim, order, index)
 
 Max dimension is defined
